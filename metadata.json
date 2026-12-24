@@ -1,0 +1,6 @@
+{
+  "name": "F.R.I.D.A.Y. AI",
+  "description": "Stark Industries AI assistant providing scheduling, real-time voice feedback, and system automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
